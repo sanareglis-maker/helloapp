@@ -1,0 +1,9 @@
+{
+  "name": "helloapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Git Takes Two — практические задания курса Git на ulearn.me",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
